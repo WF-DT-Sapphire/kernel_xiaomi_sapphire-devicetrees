@@ -34,8 +34,8 @@
 		qcom,mdss-dsi-tx-eot-append;
 		qcom,esd-err-irq-gpio = <&tlmm 33 8194>;
 		qcom,mdss-brightness-init-level = <307>;
-		qcom,mdss-pan-physical-height-dimension = <1546>;
-		qcom,mdss-pan-physical-width-dimension = <695>;
+		qcom,mdss-pan-physical-height-dimension = <155>;
+		qcom,mdss-pan-physical-width-dimension = <70>;
 		qcom,mdss-dsi-reset-sequence = [00 00 00 00 00 00 00 0a 00 00 00 01 00 00 00 0a];
 		qcom,mdss-dsi-bl-dcs-type-ss-ea;
 		qcom,mdss-dsi-mdp-trigger = "none";
