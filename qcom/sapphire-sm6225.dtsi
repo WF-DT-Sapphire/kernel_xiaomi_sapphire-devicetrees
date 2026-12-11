@@ -11,6 +11,10 @@
 #include <dt-bindings/clock/qcom,rpmcc.h>
 #include <dt-bindings/iio/qti_power_supply_iio.h>
 
+&{/soc/restart@440b000} {
+	/* Keep the ramoops RAM region intact across a normal reboot. */
+	qcom,force-warm-reboot;
+};
 
 &thermal_zones {
 	pm6125-tz {
